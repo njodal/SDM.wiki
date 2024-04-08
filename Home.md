@@ -1,0 +1,14 @@
+This project implements many type of [Sparse Distributed Memory](https://en.wikipedia.org/wiki/Sparse_distributed_memory).
+
+# References
+
+## Types
+* [Integer Sparse Distributed Memory](https://digitalcommons.memphis.edu/cgi/viewcontent.cgi?article=1041&context=ccrg_papers)
+  * this is a special case where integer are used instead of bits
+  * [Integer SDM, analisys and results](https://d1wqtxts1xzle7.cloudfront.net/66381088/j.neunet.2013.05.00520210420-16574-rj1dqo-libre.pdf?1618981368=&response-content-disposition=inline%3B+filename%3DInteger_sparse_distributed_memory_Analys.pdf&Expires=1712547913&Signature=N6RxaDDg5vr0L0QWTWoKZ5f~-U0c4E-0CqdspVnYL3tTwbhJcWydcq6pMD-Ve0GQlAC0PQne4MUShv0yysBz~Ghug3DJewwovU8bcbmp2u3XhbWSBBBqQ~ay0v8XXImvaF3y9Z5A5sixFtrNb5UrfOWF8XNnmrGjiehkZ54WEKva5WwsVY9LN7KEuGkTlRxR9Ra~n953MVlK3V1G6u9tHpeglnv9wMDUvi4ITK8IusbMSPkcfMBIv~44fmt-psrQ~0Pm~2aJBwu6ZHqy--NT7QaTPOBCfKjmF6lIxgONWIiOphQDIwU09ND7L5ik5y6BQtJI364OGT~SjY4j48Oyvg__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA) its a follow up paper from same authors
+
+
+## Usages
+* [Assis - Cicerone Robot With Visual Obstacle Avoidance Using a Stack of Odometric Data](https://www.iaeng.org/IJCS/issues_v45/issue_1/IJCS_45_1_26.pdf)
+  * uses an 'arithmetic SDM' to store images along a path in order to later let the vehicle replicate the path
+
