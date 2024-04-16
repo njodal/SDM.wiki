@@ -20,3 +20,11 @@ This project implements many type of [Sparse Distributed Memory](https://en.wiki
 * [Assessing a sparse distributed memory using different encoding methods](https://www.academia.edu/88964610/Assessing_a_sparse_distributed_memory_using_different_encoding_methods) discuss how to encode an image to be stored in an SDM
 * [Assessing the Performance of SDM-based Robot Navigation with Different Image Processing Techniques](https://www.iaeng.org/IJCS/issues_v39/issue_4/IJCS_39_4_03.pdf) details the kind of prepossessing the image needs and the encoding used
 
+
+# Encoding
+The black magic on successfully using an SDM lays in how to encode the information.
+
+* [SOME METHODS OF ENCODING SIMPLE VISUAL IMAGES FOR USE WITH A SPARSE DISTRIBUTED MEMORY, WITH APPLICATIONS TO CHARACTER RECOGNITION](https://ntrs.nasa.gov/api/citations/19920003218/downloads/19920003218.pdf) presents a clever method to define characters as a set of lines and arcs that can be encoded in an SDM
+* [The Spatter Code for Encoding Concepts at Many Levels](https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=940f29f161666a673abd79ce80021474cd6118ec)
+* [Fully Distributed Representation](https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=b68ff3c9a767558cf4d381e4a3aa507505d01957) here Kanerva himself discuss how to store a table of records in an SDM
+
